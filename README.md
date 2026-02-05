@@ -1,6 +1,7 @@
 # JustRedeem
 ![GitHub Downloads (all releases)](https://img.shields.io/github/downloads/flxzor/JustRedeem/total)
 ![GitHub Release](https://img.shields.io/github/v/release/flxzor/JustRedeem)
+
 A code redemption plugin for Endstone servers. Players can redeem codes to receive rewards, and admins can create and manage codes through an intuitive UI.
 
 ## Features
