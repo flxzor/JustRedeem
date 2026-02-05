@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "endstone-just-redeem"
+version = "1.0.0"
+dependencies = []
+authors = [
+    { name = "flxzor", email = "felixerlangga.contact@gmail.com" },
+]
+description = "A code redemption plugin for Endstone servers"
+readme = "README.md"
+license = { file = "LICENSE" }
+keywords = ["endstone", "plugin","redeem","code","gift","reward","voucher","coupon","promo"]
+
+[project.urls]
+Homepage = "https://github.com/flxzor/JustRedeem"
+
+[project.entry-points."endstone"]
+just-redeem = "endstone_just_redeem:JustRedeemPlugin"
